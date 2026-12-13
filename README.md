@@ -21,7 +21,7 @@ FIFA prides itself on promoting equality and fairness on and off football fields
 
 ## Why is This Comparison Necessary?
 
-An analysis of FIFA World Cup statistics over time is necessary to identify potential correlations between a country's infrastructure and their performance in the World Cup. Important variables, such as team demographics, and country tenure of the sport is taken into account. This analysis can be used to identify any potential areas of improvement related to international football, raise awareness of hidden disparaties, and form predictions for upcoming World Cup tournaments. 
+An analysis of FIFA World Cup statistics over time is necessary to identify potential correlations between a country's infrastructure and their performance in the World Cup. Important variables, such as team demographics, and country tenure of the sport is taken into account. This analysis can be used to identify any potential areas of improvement related to international football, raise awareness of hidden dispiraties, and form predictions for upcoming World Cup tournaments. 
 
 ## What is Analyzed in This Comparison?
 
